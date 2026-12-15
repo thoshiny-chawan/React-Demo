@@ -36,10 +36,7 @@ function Contact() {
     return 200 - message.length;
   },[message]);
 
-//   const remainingCharacters = (() => {
-//     console.log("Character calcu run");
-//     return 200 - message.length;
-//   })();
+
  
 function onSubmit(data) {
     // console.log("Contact Details:", data);

@@ -16,7 +16,6 @@ function UserList({users=[], onEdit,onDelete}){
 
                     <h3>{user.name}</h3>
                     <p>{user.email}</p>
-
                     </Link>
                     
 

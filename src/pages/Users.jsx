@@ -26,7 +26,7 @@ function Users(){
       source :"manual"
     };
     setUsers((previousUsers)=>[...previousUsers, newUser]);
-    //setUsers({...users,newUser});
+    
     console.log(newUser);
   }
   function deleteUser(id){
@@ -57,7 +57,7 @@ function Users(){
       <select className="sort-select" 
       value = {sortOrder} 
       onChange = {(e) => setSortOrder(e.target.value)}>
-        <option value="default">Default</option>
+        <option value="Filter">Filter</option>
         <option value ="A-Z">Name A-Z</option>
         <option value = "Z-A">Name Z-A</option>
       </select>

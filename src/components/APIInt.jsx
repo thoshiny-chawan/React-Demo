@@ -41,14 +41,7 @@ if(error){
 
 return(
     <div className="Apps">
-        {/* <h1>user List</h1> */}
-        {/* {users.map((user) => (
-            <div key={user.id}>
-                <h2>{user.name}</h2>
-                <h2>{user.email}</h2>
-                </div>
-                
-        ))} */}
+       
     </div>
 );
 }

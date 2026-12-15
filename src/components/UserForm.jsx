@@ -2,7 +2,7 @@ import { useState } from "react";
 import Input from "./Input";
 import Button from "./Button";
 
-function UserForm({addUser,editUser,updateUsers,cancelEdit}){
+function UserForm({addUser}){
     const [name, setName] =useState("");
     const [email, setEmail] = useState("");
 
@@ -15,31 +15,13 @@ function UserForm({addUser,editUser,updateUsers,cancelEdit}){
             alert("please enter all details");
             return;
         }
-        if(editUser){
-            updateUsers(name,email);
-
-        }else{
-            addUser(name,email);
-        }
+        addUser(name,email);
         setName("");
         setEmail("");
     }
 
 
-function handleEdit(user){
-    setName(user.name);
-    setEmail(user.email);
-}
-if(editUser && name === "" && email === ""){
-    handleEdit(editUser);
 
-}
-
-function handleCancel(){
-    setName("");
-    setEmail("");
-    cancelEdit();
-}
 return(
     <form className="user-form" onSubmit={handleSubmit}>
         {/* <input 
@@ -65,9 +47,9 @@ return(
         onChange={(event)=> setEmail(event.target.value)}
         />
 
-        <Button type="submit" text={editUser ? "Update user" :"Add User"} />
+        <Button type="submit" text="Add User" />
 
-        {editUser && ( <Button type="button" onClick={handleCancel} Cancel />)}
+        
     </form>
 );
 }

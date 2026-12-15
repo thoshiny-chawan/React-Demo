@@ -1,0 +1,327 @@
+
+/* General styling */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+}
+
+/* Main App */
+.app {
+  width:100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+.app h1 {
+  text-align: center;
+  color: #263b63;
+  margin-bottom: 30px;
+}
+
+/* Add User Form */
+.user-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.form-input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.form-input:focus,
+.search-input:focus,
+.sort-select:focus {
+  outline: none;
+  border-color: #3767d5;
+}
+
+/* Buttons */
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.user-form button {
+  background-color: #3767d5;
+  color: white;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Search and Sort */
+.search-controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+.sort-select {
+  width: 180px;
+  padding: 13px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  background-color: white;
+  color: #333;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.sort-select option {
+  background-color: white;
+  color: #333;
+}
+
+/* User List */
+.user-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.user-list h2 {
+  grid-column: 1 / -1;
+  color: #263b63;
+}
+
+/* Individual User Card */
+.user-card {
+  background-color: white;
+  padding: 22px;
+  border-radius: 10px;
+  border: 1px solid #e1e5ed;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.user-card h3 {
+  color: #263b63;
+  margin-top: 0;
+}
+
+.user-card p {
+  color: #666;
+  overflow-wrap: anywhere;
+}
+
+/* Edit and Delete */
+.edit-btn {
+  background-color: #2563eb;
+  color: white;
+  margin-right: 8px;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 15px;
+  background-color: rgb(60, 24, 113);
+  color: white;
+  padding: 15px 25px;
+}
+.header h2{
+  margin:0;
+  color:white;
+}
+ 
+.nav-links {
+  display: flex;
+  align-item: center;
+  gap: 25px;
+}
+ 
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+ 
+/* Sidebar */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 200px;
+  flex-shrink: 0;
+  min-height: 400px;
+  padding: 20px;
+  background-color: rgb(58, 13, 58);
+  border-radius: 5px;
+}
+ 
+.sidebar a {
+  color: pink;
+  text-decoration: none;
+  
+}
+.sidebar h3{
+  color: palevioletred;
+}
+.about h1, .home h1{
+  color:black;
+}
+ 
+/* Active navigation */
+.nav-links a.active,
+.sidebar a.active {
+  color: #007bff;
+  font-weight: bold;
+}
+ 
+/* Layout */
+.layout {
+  display: flex;
+  flex:1;
+  width:100%;
+  min-height: 0;
+}
+ 
+.layout main {
+  flex: 1;
+  min-width: 0;
+  padding: 25px;
+}
+.user-card-link{
+  display: block;
+  text-decoration: none;
+ 
+  cursor: pointer;
+}
+.footer{
+  width: 100%;
+  margin-top: auto;
+  padding: 12px;
+  background-color: rgb(8, 10, 10);
+  color: white;
+  text-align:center;
+
+
+}
+.contact-form form{
+  display: flex;
+  flex-direction: column;
+  width:40%;
+  gap:15px;
+}
+.contact-form textarea{
+  width: 100%;
+  min-height: 100px;
+  padding: 12px;
+  font-family: Arial,sans-serif;
+
+
+}
+.error-message{
+  color:red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+.error-input{
+  border: 1px solid red !important;
+  outline: none;
+}
+/* Mobile Responsive */
+@media (max-width: 650px) {
+
+  .header{
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding:15px;
+  }
+  .nav-link{
+    justify-content: center;
+    flex-wrap:wrap;
+    gap:18px;
+  }
+  .layout{
+    flex-direction: column;
+  }
+  .sidebar{
+    width: 100%;
+    min-height: auto;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:15px;
+    padding:15px;
+  }
+  .sidebar h3{
+    width: 100%;
+    text-align: center;
+    margin: 0;
+  }
+  .layout main{
+    padding: 15px;
+  }
+  .app {
+    margin: 0 auto;
+    padding: 15px;
+  }
+
+  .user-form,
+  .search-controls {
+    flex-direction: column;
+  }
+
+  .sort-select{
+    width:100%;
+  }
+
+
+  .user-list {
+    grid-template-columns: 1fr;
+  }
+  .app h1{
+    font-size: 28px;
+  }
+  .contact-form form{
+  display: flex;
+  flex-direction: column;
+  gap:15px;
+}
+.error-message{
+  color:red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+.error-input{
+  border: 1px solid red !important;
+  outline: none;
+  
+}
+}
+ 

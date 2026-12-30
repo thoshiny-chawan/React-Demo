@@ -254,8 +254,9 @@ button:hover {
   border: 1px solid red !important;
   outline: none;
 }
+/* User Management application styles */
 .add-user:disabled{
-  background-color: gray;
+  background-color: rgb(238, 248, 158);
 
 
 }

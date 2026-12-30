@@ -20,7 +20,7 @@ function UserDetails(){
         async function fetchUser(){
             try{
                 setLoading(true);
-                setError("");
+                
 
                 const response = await 
                 fetch(`https://jsonplaceholder.typicode.com/users/${id}`);
@@ -36,11 +36,17 @@ function UserDetails(){
         }
         fetchUser();
     },[id, selectedUser]);
-    if(loading) return <p>Loading user details...</p>;
-    if(error) return <p>
-        {error}
-    </p>;
-    if(!user) return <p>User not found</p>
+        
+    if(loading) 
+        return 
+        <p>Loading user details...</p>;
+    if(error) 
+        return 
+        <p>{error}</p>;
+    if(!user)
+         return 
+         <p>User not found</p>
+         
     return(
         <div className="user-card">
             <h1>User Details</h1>

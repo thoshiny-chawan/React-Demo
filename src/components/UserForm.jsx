@@ -6,6 +6,8 @@ function UserForm({addUser}){
     const [name, setName] =useState("");
     const [email, setEmail] = useState("");
 
+    const isFormInvaild = !name.trim() || !email.trim() || !email.includes("@");
+
     console.log("userForm render");
 
     function handleSubmit(event){
@@ -15,12 +17,13 @@ function UserForm({addUser}){
             alert("please enter all details");
             return;
         }
+
         addUser(name,email);
         setName("");
         setEmail("");
     }
 
-
+ const cars = ["Renaul" ,"Abc","maruti","houda"]
 
 return(
     <form className="user-form" onSubmit={handleSubmit}>
@@ -47,9 +50,10 @@ return(
         onChange={(event)=> setEmail(event.target.value)}
         />
 
-        <Button type="submit" text="Add User" />
+        {/* <Button type="submit" disabled = {!name.trim()} text="Add User" /> */}
+        {/* <button type="submit" disabled = {!name.trim() || !email.trim()  }  style={{backgroundColor: !name.trim() || !email.trim() ?"grey" :"Blue"}} >Add Users</button> */}
 
-        
+         <button type = "submit" disabled ={isFormInvaild} className="add-user">Add User</button>
     </form>
 );
 }

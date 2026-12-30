@@ -1,24 +1,4 @@
 
-// //   return <h1>Hiiii</h1>;
-// // }
-
-// // function App(){
-// //   return(
-// //     <BrowserRouter>
-// //     <Routes>
-// //       <Route path="/" element={<Home1 />}/>
-// //     </Routes>
-// //     </BrowserRouter>
-// //   );
-
-// // }
-// // export default App;
-
-// // function App(){
-// //   return <h1>r u working</h1>;
-// // }
-// // export default App;
-
 import {
   createBrowserRouter,
   createRoutesFromElements,
@@ -26,8 +6,7 @@ import {
   RouterProvider
 } from "react-router-dom";
 
-import { useState, useRef, useCallback } from "react";
-
+import { useState,  } from "react";
 import Layout from "./layouts/Layout";
 import Home from "./pages/Home";
 import Users from "./pages/Users";
@@ -58,8 +37,7 @@ function App() {
 
   return (
     <UserContext.Provider
-      value={{ users, setUsers }}
-    >
+      value={{ users, setUsers }}>
       <RouterProvider router={route} />
     </UserContext.Provider>
   );

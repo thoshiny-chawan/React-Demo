@@ -12,6 +12,8 @@ function Users(){
   console.log("Users:",users);
   console.log("isARRAY", Array.isArray(users));
 
+  const [selectedUser, setSelectedUser] = useState(null);
+
 
 
   const {searchTerm, setSearchTerm,
@@ -43,6 +45,7 @@ function Users(){
   return(
     <div className= "app" >
       <h1>User List</h1>
+      {/* <h4>Selected user : {selectedUser?.name || "none"}</h4> */}
 
       <Apps setUsers = {setUsers} />
 
@@ -67,6 +70,7 @@ function Users(){
       users={filteredUsers}
       onDelete={deleteUser}
       onEdit ={editUser}
+      // onSelectUser={setSelectedUser}
 
       />
       

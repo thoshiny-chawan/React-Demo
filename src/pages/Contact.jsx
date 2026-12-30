@@ -61,7 +61,6 @@ function onSubmit(data) {
     <div className="contact-form">
  
       <h2>Contact Form</h2>
- 
       <form onSubmit={handleSubmit(onSubmit)}>
  
         <Input
